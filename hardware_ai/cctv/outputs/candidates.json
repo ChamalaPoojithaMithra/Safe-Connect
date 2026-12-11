@@ -1,0 +1,272 @@
+[
+    {
+        "track_id": 1,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "black",
+        "timestamp": "2026-12-11T04:32:14.621400",
+        "evidence_path": "sample_evidence.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 2,
+        "camera_id": "CAM_01",
+        "upper_color": "black",
+        "lower_color": "black",
+        "timestamp": "2026-12-11T04:34:51.305603",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_2_20261211_043451_205237.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 3,
+        "camera_id": "CAM_01",
+        "upper_color": "gray",
+        "lower_color": "gray",
+        "timestamp": "2026-12-11T04:34:51.413346",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_3_20261211_043451_308601.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 4,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "blue",
+        "timestamp": "2026-12-11T04:34:51.568195",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_4_20261211_043451_422028.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 5,
+        "camera_id": "CAM_01",
+        "upper_color": "orange",
+        "lower_color": "orange",
+        "timestamp": "2026-12-11T04:34:51.688009",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_5_20261211_043451_599486.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 6,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "blue",
+        "timestamp": "2026-12-11T04:34:51.769999",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_6_20261211_043451_689505.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 7,
+        "camera_id": "CAM_01",
+        "upper_color": "orange",
+        "lower_color": "orange",
+        "timestamp": "2026-12-11T04:34:52.993151",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_7_20261211_043452_892916.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 8,
+        "camera_id": "CAM_01",
+        "upper_color": "orange",
+        "lower_color": "orange",
+        "timestamp": "2026-12-11T04:34:53.255928",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_8_20261211_043453_006814.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 9,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "blue",
+        "timestamp": "2026-12-11T04:34:53.452337",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_9_20261211_043453_286014.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 10,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "gray",
+        "timestamp": "2026-12-11T04:34:55.843487",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_10_20261211_043455_776678.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 11,
+        "camera_id": "CAM_01",
+        "upper_color": "black",
+        "lower_color": "black",
+        "timestamp": "2026-12-11T04:34:56.816359",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_11_20261211_043456_756195.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 12,
+        "camera_id": "CAM_01",
+        "upper_color": "orange",
+        "lower_color": "orange",
+        "timestamp": "2026-12-11T04:35:04.758716",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_12_20261211_043504_669661.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 13,
+        "camera_id": "CAM_01",
+        "upper_color": "orange",
+        "lower_color": "red",
+        "timestamp": "2026-12-11T04:35:06.586887",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_13_20261211_043506_526585.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 15,
+        "camera_id": "CAM_01",
+        "upper_color": "gray",
+        "lower_color": "gray",
+        "timestamp": "2026-12-11T04:35:10.851386",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_15_20261211_043510_763489.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 16,
+        "camera_id": "CAM_01",
+        "upper_color": "orange",
+        "lower_color": "orange",
+        "timestamp": "2026-12-11T04:35:10.938986",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_16_20261211_043510_855893.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 18,
+        "camera_id": "CAM_01",
+        "upper_color": "black",
+        "lower_color": "black",
+        "timestamp": "2026-12-11T04:35:16.936981",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_18_20261211_043516_826296.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 19,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "blue",
+        "timestamp": "2026-12-11T04:35:21.426130",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_19_20261211_043521_358277.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 20,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "white",
+        "timestamp": "2026-12-11T04:35:25.817205",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_20_20261211_043525_708269.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 23,
+        "camera_id": "CAM_01",
+        "upper_color": "black",
+        "lower_color": "blue",
+        "timestamp": "2026-12-11T04:35:32.964438",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_23_20261211_043532_904354.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 25,
+        "camera_id": "CAM_01",
+        "upper_color": "gray",
+        "lower_color": "gray",
+        "timestamp": "2026-12-11T04:35:52.509704",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_25_20261211_043552_432368.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 27,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "black",
+        "timestamp": "2026-12-11T04:35:56.026628",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_27_20261211_043555_962186.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 28,
+        "camera_id": "CAM_01",
+        "upper_color": "orange",
+        "lower_color": "red",
+        "timestamp": "2026-12-11T04:35:56.551219",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_28_20261211_043556_441806.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 29,
+        "camera_id": "CAM_01",
+        "upper_color": "black",
+        "lower_color": "gray",
+        "timestamp": "2026-12-11T04:36:05.424271",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_29_20261211_043605_351918.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 32,
+        "camera_id": "CAM_01",
+        "upper_color": "gray",
+        "lower_color": "orange",
+        "timestamp": "2026-12-11T04:36:16.123906",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_32_20261211_043616_048720.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 34,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "yellow",
+        "timestamp": "2026-12-11T04:36:34.326632",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_34_20261211_043634_264507.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 35,
+        "camera_id": "CAM_01",
+        "upper_color": "gray",
+        "lower_color": "gray",
+        "timestamp": "2026-12-11T04:36:34.857656",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_35_20261211_043634_779657.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 36,
+        "camera_id": "CAM_01",
+        "upper_color": "yellow",
+        "lower_color": "orange",
+        "timestamp": "2026-12-11T04:36:37.808621",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_36_20261211_043637_695514.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 37,
+        "camera_id": "CAM_01",
+        "upper_color": "blue",
+        "lower_color": "white",
+        "timestamp": "2026-12-11T04:36:38.567391",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_37_20261211_043638_482617.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 38,
+        "camera_id": "CAM_01",
+        "upper_color": "gray",
+        "lower_color": "blue",
+        "timestamp": "2026-12-11T04:36:48.288053",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_38_20261211_043648_198066.jpg",
+        "review_required": true
+    },
+    {
+        "track_id": 39,
+        "camera_id": "CAM_01",
+        "upper_color": "green",
+        "lower_color": "black",
+        "timestamp": "2026-12-11T04:36:51.140469",
+        "evidence_path": "D:\\Safe-Connect\\hardware_ai\\cctv\\outputs\\evidence\\CAM_01_person_39_20261211_043651_078726.jpg",
+        "review_required": true
+    }
+]

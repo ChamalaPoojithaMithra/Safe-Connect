@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+hardware_ai/cctv/outputs/tracking/
+
+hardware_ai/cctv/outputs/*.jpg
+hardware_ai/cctv/outputs/evidence/
+hardware_ai/cctv/videos/*.mp4
