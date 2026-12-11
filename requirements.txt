@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+opencv-python-headless
+ultralytics
+numpy
+pandas
+paho-mqtt
