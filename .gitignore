@@ -1,7 +1,33 @@
+
+# Python cache
 __pycache__/
 *.py[cod]
-hardware_ai/cctv/outputs/tracking/
+*.pyc
 
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite3
+
+# Pytest
+.pytest_cache/
+
+# CCTV AI generated outputs
+hardware_ai/cctv/outputs/tracking/
 hardware_ai/cctv/outputs/*.jpg
 hardware_ai/cctv/outputs/evidence/
+
+# CCTV AI video files
 hardware_ai/cctv/videos/*.mp4
+
+# General logs
+*.log
